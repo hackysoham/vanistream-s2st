@@ -1,0 +1,25 @@
+Sarvam End-Term Submission HF Links (Team VaniStream)
+=================================================
+
+Dataset Repository
+----------------
+- repo: <private-hf-org>/sarvam-midterm-dataset
+- revision: 485ed9e95b5ed505bbe2025e92a0b49e6c2a390d
+- description: Private HF dataset containing Sarvam midterm Part A data
+
+Weights Repository
+-----------------
+- repo: <private-hf-org>/sarvam_hf
+- revision: 72098cff11cf934606eaf362770f1575c424c17c
+- description: Fine-tuned S2ST weights (RL u300 t0.65, merged)
+
+Base Checkpoint
+--------------
+- repo: dhruvsarvam/sarvam-base-checkpoint
+- revision: d11f5f7adddd4e9d96666d8ca810815b232e44fd
+- description: Base TTS checkpoint used for all training stages
+
+Part A Record ID Pin
+-------------------
+- revision: 485ed9e95b5ed505bbe2025e92a0b49e6c2a390d
+- description: Audio-verified Part A manifest revision used for training
