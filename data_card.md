@@ -13,7 +13,7 @@ A `199.41 h` (`40,732`-clip) Hindi–English speech translation corpus compliant
 | Property | Value |
 | --- | --- |
 | **Dataset Repository (private)** | `<private-hf-org>/sarvam-midterm-dataset` |
-| **Revision (`hf_links.txt`)** | `485ed9e95b5ed505bbe2025e92a0b49e6c2a390d` *(note: Final Report Table XXI cites `d2d8f9ed`; see Section 8)* |
+| **Revision** | `485ed9e95b5ed505bbe2025e92a0b49e6c2a390d` *(note: Final Report Table XXI cites `d2d8f9ed`; see Section 8)* |
 | **Total Clips** | **`40,732`** (`29,502` real / `11,230` synthetic) |
 | **Total Hours** | **`199.41 h`** (`0.59 h` below `200 h` cap) |
 | **Real vs. Synthetic** | **`112.91 h` real (56.6%)** / **`86.50 h` synthetic (43.4%)** |
@@ -154,7 +154,7 @@ Source code: `src/01_data_engine/` (`data_pipeline/`, `notebooks/`, `voice_gener
 
 ## 8. Revision & Discrepancy Notes
 
-1. **Part A HF revision mismatch:** `hf_links.txt` pins `<private-hf-org>/sarvam-midterm-dataset` at **`485ed9e95b5ed505bbe2025e92a0b49e6c2a390d`** ("audio-verified Part A manifest revision used for training"), while Final Report Table XXI cites short hash **`d2d8f9ed`** for the same repo. Both are recorded here transparently.
+1. **Part A HF revision mismatch:** Submission metadata pins `<private-hf-org>/sarvam-midterm-dataset` at **`485ed9e95b5ed505bbe2025e92a0b49e6c2a390d`** ("audio-verified Part A manifest revision used for training"), while Final Report Table XXI cites short hash **`d2d8f9ed`** for the same repo. Both are recorded here transparently.
 2. **Corpus table rounding:** `rasa_hindi` is `17.85 h` (matching Mid-Term Report Table I so public corpora sum exactly to `109.93 h` and total to `199.41 h`). An earlier draft of `model_card.md` rounded this to `17.86 h`.
 3. **`en_alt` counts:** The Part A manifest carries `en_alt` entries for `29,451` records; Part B training-pair construction selected `en_alt` on **`11,449` records (28%)** and `en_text` on **`29,283` records** (Final Report Table IV).
 

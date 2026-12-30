@@ -229,9 +229,8 @@ Evaluated on the identical **group-disjoint held-out test split** (`1,998` clips
 | Stage 3 Latency RL (`RL u300`) | `src/05_rl_grpo/` |
 | Evaluation suite | `src/06_evaluation/` |
 | Mechanistic audit & experiments | `src/07_mechanistic_audit/` |
-| Compact logs & result tables | `the Final Report tables` |
 
-> **Artifact revision note:** `hf_links.txt` pins Part A at `<private-hf-org>/sarvam-midterm-dataset@485ed9e95b5ed505bbe2025e92a0b49e6c2a390d` and merged weights at `<private-hf-org>/sarvam_hf@72098cff11cf934606eaf362770f1575c424c17c`. Final Report Table XXI cites short hash `d2d8f9ed` for Part A and `sarvam-s2st-rl@5dd646dc` for RL code/logs. See [`TRAINING.md`](TRAINING.md#7-pinned-artifacts-revisions--known-discrepancies).
+> **Artifact revision note:** Submission metadata pins Part A at `<private-hf-org>/sarvam-midterm-dataset@485ed9e95b5ed505bbe2025e92a0b49e6c2a390d` and merged weights at `<private-hf-org>/sarvam_hf@72098cff11cf934606eaf362770f1575c424c17c`. Final Report Table XXI cites short hash `d2d8f9ed` for Part A and `sarvam-s2st-rl@5dd646dc` for RL code. See [`TRAINING.md`](TRAINING.md#7-pinned-artifacts-revisions--known-discrepancies).
 
 ---
 

@@ -2,7 +2,7 @@
 
 End-to-end training recipe for **Team VaniStream**'s real-time Hindi → English streaming speech-to-speech translation (S2ST) system submitted to the **Sarvam Inter-IIT Tech Meet 15.0** competition.
 
-All numbers, hyperparameters, and design decisions below are grounded in the End-Term Report ([`docs/PLAN.md`](docs/PLAN.md), `final_report.pdf`), `container_info.txt`, and `hf_links.txt`.
+All numbers, hyperparameters, and design decisions below are grounded in the End-Term Report (`docs/final_report.pdf`) and `docs/container_info.txt`.
 
 > **Internal naming alias:** In plots and the container image, the supervised starting point for RL — **`V2 x0.65 (+dep040) + T=0.6`** — is aliased as **`v9_best`** (`models/u300_t065` in the container holds merged `v9_best` + `RL u300` decoded at `T_text = 0.65`).
 
@@ -219,7 +219,7 @@ On the 200-clip dev suite + 267-clip disjoint confirmation suite, **RL u250 at `
 
 ## 7. Pinned Artifacts, Revisions & Known Discrepancies
 
-| Artifact | Source: `hf_links.txt` / `container_info.txt` | Source: Final Report Table XXI |
+| Artifact | Source: Submission Metadata / `container_info.txt` | Source: Final Report Table XXI |
 | --- | --- | --- |
 | Base checkpoint | `dhruvsarvam/sarvam-base-checkpoint` @ `d11f5f7adddd4e9d96666d8ca810815b232e44fd` | `dhruvsarvam/sarvam-base-checkpoint` (hash not repeated) |
 | **Part A dataset** *(flag)* | `<private-hf-org>/sarvam-midterm-dataset` @ **`485ed9e95b5ed505bbe2025e92a0b49e6c2a390d`** | `<private-hf-org>/sarvam-midterm-dataset` @ **`d2d8f9ed`** |
@@ -228,7 +228,7 @@ On the 200-clip dev suite + 267-clip disjoint confirmation suite, **RL u250 at `
 | Merged submitted weights (`RL u300`) | `<private-hf-org>/sarvam_hf` @ `72098cff11cf934606eaf362770f1575c424c17c` (`models/u300_t065`) | code & logs `sarvam-s2st-rl@5dd646dc` |
 | Test IDs hash (1,998 clips) | — | `2910825e` |
 
-> **Transparency note on revision mismatch:** `hf_links.txt` pins `<private-hf-org>/sarvam-midterm-dataset` at `485ed9e95b5ed505bbe2025e92a0b49e6c2a390d` ("audio-verified Part A manifest revision used for training"), whereas Final Report Table XXI cites short commit `d2d8f9ed` for the same repository. Both hashes are documented above pending final Hugging Face repo audit. Likewise, `hf_links.txt` points to the merged serving weights repository (`<private-hf-org>/sarvam_hf@72098cff…`), whereas Table XXI cites the RL code/log commit (`sarvam-s2st-rl@5dd646dc`) and Part B pairs repo (`Lorav9T/sarvam-hi-en-s2st@f7c0f198`).
+> **Transparency note on revision mismatch:** Submission metadata pins `<private-hf-org>/sarvam-midterm-dataset` at `485ed9e95b5ed505bbe2025e92a0b49e6c2a390d` ("audio-verified Part A manifest revision used for training"), whereas Final Report Table XXI cites short commit `d2d8f9ed` for the same repository. Both hashes are documented above pending final Hugging Face repo audit. Likewise, `container_info.txt` points to the merged serving weights repository (`<private-hf-org>/sarvam_hf@72098cff…`), whereas Table XXI cites the RL code commit (`sarvam-s2st-rl@5dd646dc`) and Part B pairs repo (`Lorav9T/sarvam-hi-en-s2st@f7c0f198`).
 
 ---
 
